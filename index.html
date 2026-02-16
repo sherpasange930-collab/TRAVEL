@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REACT INTRO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     
+    <div id="root">
+
+    </div>
+    <script
+      crossorigin
+      src="https://unpkg.com/react@17/umd/react.development.js"
+    ></script>
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@17/umd/react-dom.development.js"
+    ></script>
+    <script src="https://unpkg.com/babel-standalone@6/babel.min.js"></script>
+    <script type="text/babel">
+        ReactDOM.render( 
+            <div>
+            <header>
+                <img src="globe.png" />
+                <h1> My  Teavel Journy. </h1>
+                </header> 
+                <Travel 
+                img="OIP.w"
+                location="Japan"
+                city="Mount Fuji"
+                about="Mount Fuji is the tallest mountain in Japan, standing at 3,776 meters (12,380 feet). Mount Fuji is the single most popular tourist site in Japan, for both Japanese and foreign tourists."
+                /> </div> , document.getElementById("root"))
+     
+
+    function Travel(props){
+        return(
+           <div className="container">
+            <div className="flex">
+            <div className="img">
+           <img src={props.img} />
+           </div>
+           <div className="text"> 
+            <img src="location-pin.png" />
+            <h5>{props.location}</h5> 
+            <h2>{props.city}</h2>
+            <p>{props.about}</p></div>
+            <hr />
+            </div>
+           </div>
+        );
+    }
+    </script>
+
+</body>
+</html>
